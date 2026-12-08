@@ -1,3 +1,5 @@
+![SRIs Logo](icon.png)
+
 # SRIs (Server Info's)
 
 SRIs is a lightweight, transparent, and user-friendly client-side utility mod for Minecraft players and server administrators. Instead of digging through the cluttered F3 debug screen, view all essential server metrics and installed plugins in one clean, customizable window.
