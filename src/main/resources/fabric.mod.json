@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "sris",
+	"version": "${version}",
+	"name": "SRIs",
+	"description": "A lightweight client-side mod for full server transparency: TPS, plugins, and 30+ settings!",
+	"authors": [
+		"bananovich"
+	],
+	"license": "MIT",
+	"icon": "assets/server-info/icon.png",
+	"environment": "*",
+	"entrypoints": {
+    "main": [
+      "com.example.serverinfo.ServerInfo"
+    ],
+    "modmenu": [
+      "com.example.serverinfo.ModMenuIntegration"
+    ]
+  },
+	"mixins": [
+		"server-info.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
