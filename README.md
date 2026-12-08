@@ -9,7 +9,11 @@ Features
 • Simple & Technical Modes: Switch between human-readable labels and raw protocol keys, and copy the full server summary as formatted Text or JSON.
 
 • Extensive Customization (YACL-style UI):
+	
 	• 8 UI Themes (Classic, Sodium, OLED, New Year, Amethyst, Modrinth, Sunset, and Ruby) with live preview and themed table backgrounds.
+	
 	• Individual Row Visibility: Toggle any row on or off to keep only the metrics you care about.
+	
 	• Full Localization: English and Russian languages (with automatic detection).
+	
 	• Flexible Access: Customizable Pause Menu button (4 corners, opacity, custom text, or hidden), dedicated hotkeys for both Server Info and Plugins screens, a main menu Changelog viewer, and client-side commands (/sris, /sris settings, /sris changelog).
