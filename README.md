@@ -1,4 +1,6 @@
-![SRIs Logo](icon.png)
+<div align="center">
+  <img src="icon.png" alt="SRIs Logo" width="230"/>
+</div>
 
 # SRIs (Server Info's)
 
